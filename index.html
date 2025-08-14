@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jota Web | Portafolio</title>
+  <meta name="description" content="Portafolio tipo CV con secciones de sobre mí, tecnologías, experiencia, proyectos, formación y extras." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="imag/code_icon_253883.ico">
+
+</head>
+<body>
+  <!-- Barra superior fija -->
+  <header class="topbar">
+    <nav class="container nav">
+      <a href="imag/-1_orig.jpeg" class="brand" style="font-family: 'Fira Mono', 'Consolas', 'Monaco', monospace; font-size: 2rem;">Jota Web</a> 
+      <button class="nav__toggle" aria-label="Abrir menú" id="menuBtn" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about">Sobre mí</a></li>
+        <li><a href="#tech">Tecnologías</a></li>
+        <li><a href="#exp">Experiencia</a></li>
+        <li><a href="#projects">Proyectos</a></li>
+        <li><a href="#edu">Formación</a></li>
+        <li><a href="#formulario">Formulario</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero container section reveal">
+      <div class="hero__text">
+        <h1 class="hero__title" style="font-family: 'Fira Mono', 'Consolas', 'Monaco', monospace; font: size 30px;;">Juan Moreno</h1>
+        <p class="hero__subtitle">Programador</p>
+        <div class="hero__meta">
+          <span class="icon-text">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.14 2 5 5.14 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.86-3.14-7-7-7Zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5Z"/></svg>
+            Manizales-Caldas
+          </span>
+          <a class="icon-text" href="mailto:[email protected]" id="emailLink">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5L4 8V6l8 5 8-5v2Z"/></svg>
+            [email: morenojuanjo2003@gmail.com]
+          </a>
+        </div>
+        <div class="hero__actions">
+          <a class="btn btn--ghost" href="html/index.html" target="_blank" aria-label="Ver CV">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Zm0 0v6h6"/></svg>
+            Ver CV
+          </a>
+          <a class="btn btn--ghost" href="https://github.com/DevJotaMoreno03" target="_blank" rel="noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2.02c-3.34.73-4.04-1.61-4.04-1.61-.55-1.4-1.34-1.77-1.34-1.77-1.09-.75.08-.74.08-.74 1.2.08 1.84 1.23 1.84 1.23 1.07 1.84 2.8 1.31 3.48 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.48-1.34-5.48-5.97 0-1.32.47-2.39 1.23-3.23-.12-.3-.53-1.52.12-3.16 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.64.24 2.86.12 3.16.77.84 1.23 1.9 1.23 3.23 0 4.64-2.81 5.66-5.49 5.96.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5Z"/></svg>
+            GitHub
+          </a>
+          <a class="btn btn--ghost" href="https://linkedin.com" target="_blank" rel="noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.94 6.5A2.44 2.44 0 1 1 6.94 1.6a2.44 2.44 0 0 1 0 4.9ZM2.9 8.1h8.08v13.78H2.9zM14.9 8.1h7.09v2.32h.1c.98-1.86 3.38-3.82 6.96-3.82 7.45 0 8.82 4.9 8.82 11.28v13h-8.08v-11.52c0-2.75-.05-6.28-3.82-6.28-3.83 0-4.41 2.99-4.41 6.09v11.71H14.9Z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+      <div class="hero__image">
+        <!-- Imagen opcional -->
+        <img src="imag/anime-boy-computer-ou5br5ghm10ac87r.jpg" alt="Foto o avatar" loading="lazy">
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="about" class="container section reveal">
+      <h2 class="section__title"style="font-family: 'Fira Mono', 'Consolas', 'Monaco', monospace; font-size: 2rem;">Sobre mí</h2>
+      <p class="lead">
+        Soy un programador en proceso inquieto por aprender, me apasiona la tecnologia, me gusta el ajedrez.
+        se que con el esfuerzo suficiente sere el mejor
+      </p>
+    </section>
+
+    <!-- BLOG Y NOTICIAS -->
+<section id="blog" class="container">
+  <h2 class="section__title">Blog & Noticias</h2>
+  <div class="blog-grid">
+    <article class="blog-card">
+      <div class="blog-img">
+        <img src="imag/python.jpg" alt="Noticia 1">
+      </div>
+      <div class="blog-content">
+        <h3 class="blog-title">Python democratiza el acceso a programación, 
+          y podría suponer el fin de C y C++</h3>
+        <p class="blog-desc">Python vio la luz hace ya más de 30 años, pero su popularidad no se ha hecho evidente hasta este mismo año, fecha en la que 
+          ha conseguido superar en uso a otros lenguajes de programación también muy afamados, como Java, C y C++.
+        Tanto por su facilidad de aprendizaje como por su versatilidad en diferentes ámbitos, que abarcan la ciberseguridad, la ciencia de datos, el desarrollo web o el aprendizaje automático
+         –tan importante en los tiempos que corren–, en 2025 es el lenguaje de programación más usado.</p>
+      </div>
+      <div class="comments-section">
+        <h4>Comentarios</h4>
+        <div class="comments-list"></div>
+        <div class="comment-form">
+          <textarea placeholder="Escribe tu comentario..." rows="3"></textarea>
+          <button class="send-comment">Enviar</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="blog-card">
+      <div class="blog-img">
+        <img src="https://via.placeholder.com/400x250" alt="Noticia 2">
+      </div>
+      <div class="blog-content">
+        <h3 class="blog-title">Actualización de la web</h3>
+        <p class="blog-desc">Se incorporó el apartado de Blog y Noticias con animaciones.</p>
+      </div>
+      <div class="comments-section">
+        <h4>Comentarios</h4>
+        <div class="comments-list"></div>
+        <div class="comment-form">
+          <textarea placeholder="Escribe tu comentario..." rows="3"></textarea>
+          <button class="send-comment">Enviar</button>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+
+    <!-- TECNOLOGÍAS -->
+    <section id="tech" class="container section reveal">
+      <h2 class="section__title"style="font-family: 'Fira Mono', 'Consolas', 'Monaco', monospace; font-size: 2rem;">Tecnologías</h2>
+      <ul class="chips">
+      <li class="chip neon-hover">C</li>
+      <li class="chip neon-hover">HTML/CSS</li>
+      <li class="chip neon-hover">Java</li>
+      <li class="chip neon-hover">Javascript</li>
+      <li class="chip neon-hover">Python</li>
+      </ul>
+    </section>
+  
+
+    <!-- EXPERIENCIA -->
+    <section id="exp" class="container section reveal">
+      <h2 class="section__title"style="font-family: 'Fira Mono', 'Consolas', 'Monaco', monospace; font-size: 2rem;">Experiencia</h2>
+      <ol class="timeline">
+        <li class="timeline__item">
+          <div class="timeline__icon" aria-hidden="true">🖥️</div>
+          <div class="timeline__content">
+            <h3 class="item__title">Pendiente <span class="item__role">· Programador</span></h3>
+            <p class="item__desc">xxxxxxxxxxxxxxxxxxxxxxxxxxx.</p>
+            <span class="item__date">2xxx</span>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <div class="timeline__icon" aria-hidden="true">🧑🏾‍💻</div>
+          <div class="timeline__content">
+            <h3 class="item__title">pendiente <span class="item__role">· El Elegido</span></h3>
+            <p class="item__desc">Me encargo de salvar el mundo.</p>
+            <span class="item__date">1999 – Actualidad</span>
+          </div>
+        </li>
+      </ol>
+    </section>
+<!-- PROYECTOS -->
+<section id="projects" class="container section reveal">
+  <h2 class="section__title"style="font-family: 'Fira Mono', 'Consolas', 'Monaco', monospace; font-size: 2rem;">Proyectos</h2>
+
+  <div class="cards">
+    <article class="card"> 
+      <div class="card__icon" aria-hidden="true">📊</div>
+      <header class="card__header">
+        <h3 class="card__title">Software random</h3>  
+        <p class="card__subtitle">xxxxxxxxxxxxxxxxxxxxxxxxxxxx</p>
+      </header>
+      <p class="card__desc">
+        Herramienta para hacer rico a otras personas.
+      </p>
+      <ul class="tags">
+        <li>Python</li>
+        <li>Django</li>
+      </ul>
+      <div class="card__media">
+        <img src="https://placehold.co/800x500/png" alt="Vista del proyecto" loading="lazy">
+      </div>
+      <div class="card__links">
+        <a class="btn btn--ghost" href="https://matrix.fandom.com" target="_blank" rel="noreferrer">Link</a>
+        <a class="btn btn--ghost" href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </article>
+    <!-- SUBIR PROYECTOS -->
+<section id="add-project" class="container section reveal">
+  <h2 class="section__title">Añadir Proyecto</h2>
+  <form id="projectForm" class="form">
+    <div class="form__group">
+      <label for="projName">Nombre del Proyecto</label>
+      <input type="text" id="projName" name="projName" required placeholder="Ej: Mi App en React">
+    </div>
+    <div class="form__group">
+      <label for="projDesc">Descripción</label>
+      <textarea id="projDesc" name="projDesc" required placeholder="Describe brevemente tu proyecto..."></textarea>
+    </div>
+    <div class="form__group">
+      <label for="projGit">Enlace a GitHub</label>
+      <input type="url" id="projGit" name="projGit" required placeholder="https://github.com/usuario/repositorio">
+    </div>
+    <button type="submit" class="btn btn--ghost">Añadir Proyecto</button>
+  </form>
+
+  <div id="projectList" class="cards" style="margin-top:20px;">
+    <!-- Aquí aparecerán los proyectos añadidos -->
+  </div>
+</section>
+
+
+    <article class="card">
+      <div class="card__icon" aria-hidden="true">🐞</div>
+      <header class="card__header">
+        <h3 class="card__title">pendiente</h3>
+        <p class="card__subtitle">xxxxxxxxxxxxxxx</p>
+      </header>
+      <p class="card__desc">
+         salvar a la humanidad.
+      </p>
+      <ul class="tags">
+        <li>C</li>
+      </ul>
+      <div class="card__media">
+        <img src="https://placehold.co/800x500/png" alt="Vista del proyecto" loading="lazy">
+      </div>
+      <div class="card__links">
+        <a class="btn btn--ghost" href="https://matrix.fandom.com" target="_blank" rel="noreferrer">Link</a>
+        <a class="btn btn--ghost" href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+    <!-- FORMACIÓN -->
+    <section id="edu" class="container section reveal">
+      <h2 class="section__title"style="font-family: 'Fira Mono', 'Consolas', 'Monaco', monospace; font-size: 2rem;">Formación</h2>
+      <div class="edu">
+        <article class="edu__card">
+          <div class="edu__icon">👨‍🎓</div>
+          <div>
+            <h3 class="edu__title">Universidad de Caldas</h3>
+            <p class="edu__subtitle">Bootcamp de programacion</p>
+            <p class="edu__note">2025</p>
+            <ul>
+              <li>fundamentos de python</li>
+               <li>estructura basica html/css </li>
+                <li>uso de frameworks,creacion de crud</li>
+            </ul>
+            <span class="edu__date">Indeterminado</span>
+          </div>
+        </article>
+        <article class="edu__card">
+          <div class="edu__icon">🎓</div>
+          <div>
+            <h3 class="edu__title">Owen Patterson High</h3>
+            <p class="edu__subtitle">Otra escuela</p>
+            <p class="edu__note">Aprendí más cosas.</p>
+            <span class="edu__date">Indeterminado</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+   <!-- EXTRA → convertido en formulario -->
+<section id="formulario" class="container section reveal">
+  <h2 class="section__title">Participa en mi Portafolio</h2>
+  <p class="lead">Suscríbete para recibir novedades y comparte tus propios proyectos.</p>
+
+  <!-- Formulario de suscripción -->
+  <form id="subscribeForm" class="form" style="margin-bottom: 30px;">
+    <div class="form__group">
+      <label for="subEmail">Tu correo electrónico</label>
+      <input type="email" id="subEmail" name="subEmail" required placeholder="tuemail@ejemplo.com">
+    </div>
+    <button type="submit" class="btn btn--ghost">Suscribirme</button>
+    <p id="subMsg" style="font-size:0.95rem; color:var(--muted); margin-top:6px;"></p>
+  </form>
+
+  <!-- Formulario para subir proyectos -->
+  <form id="userProjectForm" class="form">
+    <div class="form__group">
+      <label for="userProjName">Nombre del Proyecto</label>
+      <input type="text" id="userProjName" name="userProjName" required placeholder="Ej: Mi App Web">
+    </div>
+    <div class="form__group">
+      <label for="userProjDesc">Descripción</label>
+      <textarea id="userProjDesc" name="userProjDesc" required placeholder="Describe tu proyecto..."></textarea>
+    </div>
+    <div class="form__group">
+      <label for="userProjGit">Enlace a GitHub</label>
+      <input type="url" id="userProjGit" name="userProjGit" required placeholder="https://github.com/usuario/repositorio">
+    </div>
+    <button type="submit" class="btn btn--ghost">Enviar Proyecto</button>
+  </form>
+
+  <!-- Lista de proyectos de usuarios -->
+  <div id="userProjectList" class="cards" style="margin-top:20px;">
+    <!-- Proyectos agregados por usuarios aparecerán aquí -->
+  </div>
+</section>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+     <footer>
+  <p>© 2025 JotaWeb. Todos los derechos reservados.</p>
+  <nav>
+    <a href="/privacidad">Política de privacidad</a> |
+    <a href="jotaajota2003@gmail.com">Contacto</a>
+  </nav>
+  <div>
+    <a href="https://github.com/DevJotaMoreno03" target="_blank"> Github</a>
+    <a href="https://instagram.com">Instagram</a>
+  </div>
+</footer>
+
+  </footer>
+
+  <!-- Modal para lightbox -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Vista ampliada">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Cerrar">×</button>
+    <img id="lightboxImg" alt="Vista ampliada">
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
